@@ -74,22 +74,32 @@ I'm a third-year **Computer and Communications Engineering** student who builds 
 
 ## Tech stack
 
-**Languages**<br>
-<img src="assets/badge-javascript.svg" height="28"> <img src="assets/badge-java.svg" height="28"> <img src="assets/badge-cpp.svg" height="28"> <img src="assets/badge-sql.svg" height="28">
+<table>
+  <tr>
+    <td><b>Languages</b></td>
+    <td align="center" width="96"><img src="assets/icons/JavaScript.svg" width="48" height="48" alt="JavaScript"><br><sub>JavaScript</sub></td><td align="center" width="96"><img src="assets/icons/Java-Dark.svg" width="48" height="48" alt="Java"><br><sub>Java</sub></td><td align="center" width="96"><img src="assets/icons/CPP.svg" width="48" height="48" alt="C++"><br><sub>C++</sub></td>
+  </tr>
+  <tr>
+    <td><b>Back end</b></td>
+    <td align="center" width="96"><img src="assets/icons/NodeJS-Dark.svg" width="48" height="48" alt="Node.js"><br><sub>Node.js</sub></td><td align="center" width="96"><img src="assets/icons/ExpressJS-Dark.svg" width="48" height="48" alt="Express"><br><sub>Express</sub></td><td align="center" width="96"><img src="assets/icons/EJS.svg" width="48" height="48" alt="EJS"><br><sub>EJS</sub></td><td align="center" width="96"><img src="assets/icons/Spring-Dark.svg" width="48" height="48" alt="Spring Boot"><br><sub>Spring Boot</sub></td>
+  </tr>
+  <tr>
+    <td><b>Databases</b></td>
+    <td align="center" width="96"><img src="assets/icons/MongoDB.svg" width="48" height="48" alt="MongoDB"><br><sub>MongoDB</sub></td><td align="center" width="96"><img src="assets/icons/MySQL-Dark.svg" width="48" height="48" alt="MySQL"><br><sub>MySQL</sub></td><td align="center" width="96"><img src="assets/icons/PLSQL.svg" width="48" height="48" alt="Oracle PL/SQL"><br><sub>Oracle PL/SQL</sub></td>
+  </tr>
+  <tr>
+    <td><b>Front end</b></td>
+    <td align="center" width="96"><img src="assets/icons/HTML.svg" width="48" height="48" alt="HTML"><br><sub>HTML</sub></td><td align="center" width="96"><img src="assets/icons/CSS.svg" width="48" height="48" alt="CSS"><br><sub>CSS</sub></td><td align="center" width="96"><img src="assets/icons/Bootstrap.svg" width="48" height="48" alt="Bootstrap"><br><sub>Bootstrap</sub></td>
+  </tr>
+  <tr>
+    <td><b>Tools</b></td>
+    <td align="center" width="96"><img src="assets/icons/Linux-Dark.svg" width="48" height="48" alt="Linux"><br><sub>Linux</sub></td><td align="center" width="96"><img src="assets/icons/Git.svg" width="48" height="48" alt="Git"><br><sub>Git</sub></td><td align="center" width="96"><img src="assets/icons/Postman.svg" width="48" height="48" alt="Postman"><br><sub>Postman</sub></td><td align="center" width="96"><img src="assets/icons/Maven-Dark.svg" width="48" height="48" alt="Maven"><br><sub>Maven</sub></td>
+  </tr>
+</table>
 
-**Back end**<br>
-<img src="assets/badge-node-js.svg" height="28"> <img src="assets/badge-express.svg" height="28"> <img src="assets/badge-ejs.svg" height="28"> <img src="assets/badge-spring-boot.svg" height="28">
+**Database design and programming:** ER modelling, normalization (1NF to BCNF), SQL, PL/SQL procedures, functions, cursors, exceptions and triggers
 
-**Databases**<br>
-<img src="assets/badge-mongodb.svg" height="28"> <img src="assets/badge-mysql.svg" height="28"> <img src="assets/badge-oracle-pl-sql.svg" height="28">
-
-**Front end**<br>
-<img src="assets/badge-html.svg" height="28"> <img src="assets/badge-css.svg" height="28"> <img src="assets/badge-bootstrap.svg" height="28">
-
-**Tools**<br>
-<img src="assets/badge-linux.svg" height="28"> <img src="assets/badge-git.svg" height="28"> <img src="assets/badge-postman.svg" height="28"> <img src="assets/badge-maven.svg" height="28">
-
-**Database design and programming:** ER modelling, normalization (1NF to BCNF), PL/SQL procedures, functions, cursors, exceptions and triggers
+<sub>Icons from <a href="https://github.com/tandpfun/skill-icons">Skill Icons</a> (MIT).</sub>
 
 ---
 
